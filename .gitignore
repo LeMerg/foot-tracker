@@ -15,7 +15,6 @@ dist-ssr
 # Secrets locaux — ne jamais committer les vraies clés
 .env
 .env.*
-!.env.example
 
 # État local de la Supabase CLI (généré par `supabase link`, pas du code projet)
 supabase/.temp
