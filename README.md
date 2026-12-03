@@ -1,33 +1,36 @@
 # 🏆 FanLog
 
-Site entre potes pour suivre tous les matchs qu'on regarde : foot, NBA et F1.
-Chacun a son pseudo, coche ce qu'il a vu, et on se compare au classement.
+A website for me and my friends to keep track of every game we watch: football, NBA and F1.
+Everyone has their own username, ticks off what they watched, and we compare on the leaderboard.
 
-👉 **En ligne : https://foot-tracker.pages.dev**
+👉 **Live: https://foot-tracker.pages.dev**
 
-## Compétitions
+![Monthly calendar](screenshots/month.png)
+![Weekly view](screenshots/week.png)
 
-- **Foot** : Premier League, La Liga, Bundesliga, Ligue 1, Serie A, Ligue des Champions, Ligue Europa, Conference League, Eredivisie, Jupiler Pro League, Liga Portugal
+## Competitions
+
+- **Football**: Premier League, La Liga, Bundesliga, Ligue 1, Serie A, Champions League, Europa League, Conference League, Eredivisie, Jupiler Pro League, Liga Portugal
 - **NBA**
-- **Formule 1** (week-ends de course complets)
+- **Formula 1** (full race weekends)
 
-## Fonctionnalités
+## Features
 
-- Calendrier par jour, semaine ou mois (grille), avec filtres par ligue
-- Statut des matchs en direct (à venir, live, terminé, reporté, annulé)
-- Détail d'un match au clic : mi-temps et arbitre au foot, quart-temps en NBA, classement complet en F1
-- Classement entre amis, filtrable par sport
-- Profil avec stats perso : équipe la plus regardée, série de jours
-- Ajout manuel d'un match qui manque
-- Même profil sur plusieurs appareils
-- Récaps automatiques sur Discord après chaque soirée de matchs, un salon par sport
-- Version mobile avec barre de navigation en bas
+- Calendar by week or month (grid view), with league filters
+- Live game status (upcoming, live, finished, postponed, cancelled)
+- Game details on click: half-time score and referee for football, quarters for NBA, full results for F1
+- Leaderboard between friends, filterable by sport
+- Profile with personal stats: most watched team, day streak
+- Add a missing game manually
+- Same profile across multiple devices
+- Automatic Discord recaps after each night of games, one channel per sport
+- Mobile version with a bottom navigation bar
 
-## Stack
+## Tech stack
 
-React, Vite, Tailwind CSS, Supabase (base de données, Edge Functions, cron), Cloudflare Pages.
-Données : football-data.org, Highlightly, balldontlie, OpenF1.
+React, Vite, Tailwind CSS, Supabase (database, Edge Functions, cron), Cloudflare Pages.
+Data: football-data.org, Highlightly, balldontlie, OpenF1.
 
 ---
 
-© 2026 LeMerg. Tous droits réservés. Code consultable uniquement, voir [LICENSE](LICENSE).
+© 2026 LeMerg. All rights reserved. Source available for viewing only, see [LICENSE](LICENSE).
